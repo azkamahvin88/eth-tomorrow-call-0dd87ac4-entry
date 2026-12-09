@@ -28,6 +28,12 @@ if not 1 <= len(ENTRY) <= 240:
     raise SystemExit(f"ENTRY is {len(ENTRY)} characters; must be 1-240.")
 if "\n" in ENTRY:
     raise SystemExit("ENTRY must be a single line.")
+if ENTRY != ENTRY.strip():
+    raise SystemExit("ENTRY must not have leading or trailing whitespace.")
+
+# Fresh-build note (post-opening rebuild, 2026-12-09 07:13 WIB):
+# thesis re-checked before submit — ETH $1,431.75 at 00:14 UTC, still
+# below the $1,505 invalidation, so the call is still live.
 
 out_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
 out_file = out_dir / "entry.txt"

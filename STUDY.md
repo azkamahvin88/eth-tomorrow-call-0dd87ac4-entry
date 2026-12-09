@@ -128,3 +128,13 @@ rounds + playoff among top 5. Criteria, most important first:
   tie-break rewards the smaller text.
 - Direction matches the tape: -35% in 30 days, faded from $1,505,
   15 straight ETF outflow sessions, price below every weekly average.
+
+## Post-opening rebuild (2026-12-09 07:13 WIB)
+
+- This entry was rebuilt from the blueprint in a fresh builder session
+  started AFTER the competition opened (07:00 WIB), per the split-roles
+  pattern: main.py written, tested, revised (whitespace guard +
+  fresh-build note), tested again, then committed.
+- Thesis re-checked at rebuild time: ETH $1,431.75 (CoinGecko, 00:14 UTC),
+  still below the $1,505 invalidation — the call is still live.
+- Entry text unchanged from the pre-opening blueprint (118 chars).
